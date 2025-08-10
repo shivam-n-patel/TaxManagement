@@ -1,0 +1,11 @@
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\bin\Debug\net9.0\TaxManagement.Exceptions.deps.json
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\bin\Debug\net9.0\TaxManagement.Exceptions.dll
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\bin\Debug\net9.0\TaxManagement.Exceptions.pdb
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\obj\Debug\net9.0\TaxManagement.Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\obj\Debug\net9.0\TaxManagement.Exceptions.AssemblyInfoInputs.cache
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\obj\Debug\net9.0\TaxManagement.Exceptions.AssemblyInfo.cs
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\obj\Debug\net9.0\TaxManagement.Exceptions.csproj.CoreCompileInputs.cache
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\obj\Debug\net9.0\TaxManagement.Exceptions.dll
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\obj\Debug\net9.0\refint\TaxManagement.Exceptions.dll
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\obj\Debug\net9.0\TaxManagement.Exceptions.pdb
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Exceptions\obj\Debug\net9.0\ref\TaxManagement.Exceptions.dll

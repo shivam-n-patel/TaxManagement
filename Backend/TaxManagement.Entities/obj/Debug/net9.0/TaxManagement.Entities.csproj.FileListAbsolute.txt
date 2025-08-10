@@ -1,0 +1,11 @@
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\bin\Debug\net9.0\TaxManagement.Entities.deps.json
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\bin\Debug\net9.0\TaxManagement.Entities.dll
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\bin\Debug\net9.0\TaxManagement.Entities.pdb
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\obj\Debug\net9.0\TaxManagement.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\obj\Debug\net9.0\TaxManagement.Entities.AssemblyInfoInputs.cache
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\obj\Debug\net9.0\TaxManagement.Entities.AssemblyInfo.cs
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\obj\Debug\net9.0\TaxManagement.Entities.csproj.CoreCompileInputs.cache
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\obj\Debug\net9.0\TaxManagement.Entities.dll
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\obj\Debug\net9.0\refint\TaxManagement.Entities.dll
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\obj\Debug\net9.0\TaxManagement.Entities.pdb
+C:\Users\Powerhouse\Desktop\TaxManagement\Backend\TaxManagement.Entities\obj\Debug\net9.0\ref\TaxManagement.Entities.dll
